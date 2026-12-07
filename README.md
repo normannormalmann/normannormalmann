@@ -20,9 +20,9 @@ I'm based in Dresden, Germany, and I build software that takes work off people's
 <!-- STATS:START -->
 | 📦 Installer downloads | 🔄 Update checks | 🔀 Pull requests | ⭐ Stars |
 |:---:|:---:|:---:|:---:|
-| **133** | **140** | **52** | **7** |
+| **175** | **184** | **53** | **8** |
 
-<sub>Downloads and update checks count release assets across all repos. As of 2026-11-30, refreshed automatically every week.</sub>
+<sub>Downloads and update checks count release assets across all repos. As of 2026-12-07, refreshed automatically every week.</sub>
 <!-- STATS:END -->
 
 ## 🚀 Projects
