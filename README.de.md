@@ -20,9 +20,9 @@ Ich sitze in Dresden und baue Software, die Arbeit abnimmt: Desktop-Apps, KI-Wor
 <!-- STATS:START -->
 | 📦 Installer-Downloads | 🔄 Update-Anfragen | 🔀 Pull Requests | ⭐ Sterne |
 |:---:|:---:|:---:|:---:|
-| **188** | **235** | **63** | **8** |
+| **217** | **328** | **70** | **8** |
 
-<sub>Downloads und Update-Anfragen zählen die Release-Assets aller Repos. Stand: 15.12.2026, wird wöchentlich automatisch aktualisiert.</sub>
+<sub>Downloads und Update-Anfragen zählen die Release-Assets aller Repos. Stand: 21.12.2026, wird wöchentlich automatisch aktualisiert.</sub>
 <!-- STATS:END -->
 
 ## 🚀 Projekte
